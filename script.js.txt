@@ -1,0 +1,13 @@
+function orderProduct(productName, price) {
+    // इकडे तुझा स्वतःचा मोबाईल नंबर टाक (सुरुवातीला 91 लाव)
+    const phoneNumber = "918767974087"; 
+    
+    // ग्राहकाने क्लिक केल्यावर मेसेज ऑटोमॅटिक तयार होईल
+    const message = `हॅलो, मला तुमची वेबसाईट पाहून ऑर्डर करायची आहे.%0A%0A*प्रॉडक्ट:* ${productName}%0A*किंमत:* ${price}%0A%0Aकृपया मला पुढील प्रोसेस सांगा.`;
+    
+    // WhatsApp वर रिडायरेक्ट करण्यासाठी लिंक
+    const whatsappURL = `https://api.whatsapp.com/ws/${phoneNumber}?text=${message}`;
+    
+    // नवीन टॅबमध्ये WhatsApp उघडेल
+    window.open(whatsappURL, '_blank');
+}

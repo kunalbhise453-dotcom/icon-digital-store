@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>डिजिटल कार्ड्स आणि रेझ्युमे स्टोअर</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">ICON Digital</div>
+        <nav>
+            <a href="#home">होम</a>
+            <a href="#products">प्रॉडक्ट्स</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>डिजिटल डिझाईन्स मिळवा एका क्लिकवर!</h1>
+        <p>प्रोफेशनल रेझ्युमे, लग्नाची पत्रिका आणि बायोडाटा अगदी कमी दरात बनवा.</p>
+        <a href="#products" class="btn">डिझाईन्स पहा</a>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <h2>आमच्या सेवा (Our Templates)</h2>
+        <div class="product-container">
+            
+            <!-- Product 1: Resume -->
+            <div class="product-card">
+                <div class="badge">Trending</div>
+                <h3>प्रोफेशनल रेझ्युमे (Resume)</h3>
+                <p>नोकरीसाठी आकर्षक आणि मॉडर्न ATS-Friendly रेझ्युमे डिझाईन्स.</p>
+                <span class="price">₹९९/-</span>
+                <button class="buy-btn" onclick="orderProduct('Professional Resume', '₹99')">WhatsApp वर ऑर्डर करा</button>
+            </div>
+
+            <!-- Product 2: Wedding Card -->
+            <div class="product-card">
+                <div class="badge">Popular</div>
+                <h3>लग्नाची पत्रिका (Wedding Card)</h3>
+                <p>व्हॉट्सॲपवर पाठवण्यासाठी सुंदर डिजिटल आणि व्हिडिओ आमंत्रण पत्रिका.</p>
+                <span class="price">₹१९९/-</span>
+                <button class="buy-btn" onclick="orderProduct('Wedding Card', '₹199')">WhatsApp वर ORDER करा</button>
+            </div>
+
+            <!-- Product 3: Biodata -->
+            <div class="product-card">
+                <div class="badge">New</div>
+                <h3>लग्नाचा बायोडाटा (Biodata)</h3>
+                <p>पसंतीसाठी लग्नाचा एक नंबर आणि देखणा बायोडाटा डिझाईन.</p>
+                <span class="price">₹४९/-</span>
+                <button class="buy-btn" onclick="orderProduct('Marriage Biodata', '₹49')">WhatsApp वर ORDER करा</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 ICON Digital Store. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
